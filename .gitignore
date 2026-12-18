@@ -1,0 +1,11 @@
+﻿.data/
+data/
+runs/
+alexnet/
+1stConv-/
+1stConv-pool-/
+models/
+*.pt
+*.pth
+.ipynb_checkpoints/
+__pycache__/
